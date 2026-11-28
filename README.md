@@ -1,5 +1,19 @@
 ![AIDERS TECH — TraceX | Advanced OSINT Intelligence Engine](Docs/assets/tracex-banner.png)
 
+## Investigation Report Preview
+
+<img src="Docs/screenshots/investigation-overview.png" width="100%" alt="Bluesky investigation overview with the public handle bsky.app, collection timestamps and an executive summary showing one observed profile.">
+
+*The Bluesky lookup returned one public profile in 7.171 seconds.*
+
+<img src="Docs/screenshots/social-media-discovery.png" width="100%" alt="Two Wikimedia Germany account cards showing the Facebook and LinkedIn identifiers declared on Wikidata, with revision links and possible-match outcomes.">
+
+*Wikidata lists Facebook and LinkedIn identifiers for Wikimedia Germany. Each card links to the revision supporting that association.*
+
+<img src="Docs/screenshots/provider-coverage.png" width="100%" alt="The Bluesky provider outcome and UTC investigation timeline above the expanded technical evidence ledger, including the source URL and SHA-256 digest.">
+
+*The timeline and evidence ledger trace the Bluesky finding to its API response, retrieval time and SHA-256 digest.*
+
 # TraceX
 
 TraceX is a command-line tool for investigating public social profiles and authorized account associations. Shadrack Musa Nzowa developed it independently for the AidersTech technical assessment in Tanzania. Enter one identifier to run the compatible adapters and generate a standalone HTML report.
