@@ -18,4 +18,3 @@ include tracex/data/host-checks.json tracex/data/host-checks-0.3.json tracex/dat
 
 include Docs/TECHNICAL-ASSESSMENT.md Docs/CLI-REFERENCE.md Docs/screenshots/*.png
 include examples/bluesky-organization.html examples/wikimedia-declarations.html
-include Docs/assets/tracex-banner.png

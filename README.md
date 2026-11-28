@@ -1,4 +1,4 @@
-![AIDERS TECH — TraceX | Advanced OSINT Intelligence Engine](Docs/assets/tracex-banner.png)
+![Terminal output for the archived Bluesky organizational lookup, showing the canonical profile, one source and one evidence extract](Docs/screenshots/terminal-bluesky.png)
 
 ## Investigation Report Preview
 
@@ -80,10 +80,6 @@ Every CLI investigation writes HTML under `reports/`. For additional formats, su
 tracex search --username bsky.app --provider bluesky \
   --export reports/bluesky.json --export reports/bluesky.csv --export reports/bluesky.pdf
 ```
-
-**Terminal.** TraceX’s terminal formatter displays the public Bluesky organizational record from the verified Kali receipt of 27 November 2026.
-
-![Terminal output for the archived Bluesky organizational lookup, showing the canonical profile, one source and one evidence extract](Docs/screenshots/terminal-bluesky.png)
 
 **HTML report.** The overview preserves the Bluesky case timestamps and provider counts. The Wikimedia example shows revision-backed social identifiers published by Wikidata. The report labels these as declarations.
 
