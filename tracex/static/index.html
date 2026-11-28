@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>TraceX · Investigation workspace</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<header>
+  <div class="mast">
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span>Trace<span class="accent">X</span></span></div>
+    <nav aria-label="Workspace navigation">
+      <button id="workNav" aria-current="page" type="button">Investigation</button>
+      <button id="catalogNav" type="button">Provider catalog</button>
+    </nav>
+    <span class="online" id="serviceStatus" role="status">Connecting</span>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <div id="notice" role="alert" hidden></div>
+  <div id="workspace">
+    <div class="title-row"><h1>Investigation workspace</h1><span class="environment">Local workstation</span></div>
+    <div class="desk">
+      <section class="sheet intake" aria-labelledby="lookupTitle">
+        <div class="section-heading"><h2 id="lookupTitle">Case intake</h2><span id="inputKind">Type undetected</span></div>
+        <form id="lookup" autocomplete="off">
+          <fieldset id="intakeFields">
+            <div class="fields">
+              <label class="wide">Identifier<input id="identifier" name="identifier" required maxlength="320" placeholder="Username, email or phone" spellcheck="false" autocapitalize="off"></label>
+              <label>Case reference<input id="caseRef" name="case_ref" required maxlength="64" pattern="[A-Za-z0-9_.\-]+" title="Use letters, digits, underscores, dots or hyphens." placeholder="Your case reference" spellcheck="false"></label>
+              <label>Phone region <small>(national numbers)</small><input id="region" maxlength="2" placeholder="e.g. TZ" pattern="[A-Za-z]{2}" autocapitalize="characters" spellcheck="false"></label>
+            </div>
+            <div id="identifierStatus" class="hint" aria-live="polite"></div>
+            <details id="providerSettings"><summary>Provider selection <span id="selectionCount"></span></summary><div id="providerChoices" class="choices"></div>
+              <label id="activityOption" class="activity" hidden><input id="activity" type="checkbox"><span>Include recent public post references from Bluesky</span></label>
+            </details>
+            <details id="declarations"><summary>Supplied account associations <span id="declarationCount"></span></summary>
+              <p class="hint">Add a case evidence reference for each account associated with this identifier. Remove the associations to change the identifier or case reference.</p>
+              <div id="associationRows"></div><button id="addAssociation" type="button" class="minor">Add association</button>
+            </details>
+            <p id="recipientPreview" class="hint" hidden></p>
+            <label class="consent"><input id="authorized" type="checkbox" required><span>I am authorized to investigate this identifier using the selected sources for this case.</span></label>
+          </fieldset>
+          <div class="form-actions"><button id="run" class="primary" disabled>Run investigation</button><span id="formStatus" class="hint" role="status"></span></div>
+        </form>
+      </section>
+      <aside class="sheet coverage" aria-labelledby="coverageTitle">
+        <div class="section-heading"><h2 id="coverageTitle">Provider coverage</h2></div>
+        <dl class="coverage-list">
+          <div><dt>Catalog entries</dt><dd id="cataloged">—</dd></div>
+          <div><dt>Implemented adapters</dt><dd id="implemented">—</dd></div>
+          <div><dt>Tested adapters</dt><dd id="tested">—</dd></div>
+          <div><dt>Live-verified adapters</dt><dd id="liveVerified">—</dd></div>
+        </dl>
+        <button id="viewCatalog" class="text-button" type="button">Inspect provider catalog</button>
+      </aside>
+    </div>
+    <section class="sheet results" aria-labelledby="resultTitle">
+      <div class="section-heading results-heading"><div><h2 id="resultTitle">Case findings</h2><p id="caseInfo" class="hint">Run an investigation to inspect provider outcomes and attributed evidence.</p></div>
+        <div class="report-actions" id="caseActions" hidden>
+          <label class="sr" for="exportFormat">Report format</label><select id="exportFormat"><option value="json">JSON</option><option value="csv">CSV</option><option value="pdf">PDF</option></select>
+          <button id="exportReport" class="minor">Export</button><button id="closeCase" class="minor">Close case</button>
+        </div>
+      </div>
+      <div id="caseLive" hidden>
+        <div class="collection"><div><strong id="caseState" role="status"></strong><span id="progressLabel"></span></div><progress id="progress" max="1" value="0" aria-label="Provider completion"></progress><p id="caseSummary" class="hint"></p></div>
+        <div class="switcher" aria-label="Findings views"><button data-view="operations" aria-pressed="true">Provider outcomes</button><button data-view="profiles" aria-pressed="false">Profiles</button><button data-view="evidence" aria-pressed="false">Evidence</button></div>
+        <div class="tools"><label>Filter results<input type="search" id="filter" placeholder="Filter this view"></label><label>Sort by<select id="sort"><option value="provider">Provider</option><option value="time">Newest first</option></select></label></div>
+        <div id="findings"></div>
+      </div>
+    </section>
+  </div>
+  <section id="catalogPage" aria-labelledby="catalogTitle" hidden>
+    <div class="title-row"><h1 id="catalogTitle">Provider catalog</h1><span id="catalogCount" class="environment"></span></div>
+    <div class="sheet">
+      <div class="tools"><label>Find a platform<input type="search" id="catalogFilter" placeholder="Platform, operation or category"></label><label>Capability<select id="catalogStatus"><option value="">All capabilities</option></select></label></div>
+      <div class="table-scroll"><table><thead><tr><th>Platform</th><th>Capability</th><th>Supported operations</th><th>Credentials</th></tr></thead><tbody id="catalogBody"></tbody></table></div>
+    </div>
+  </section>
+</main>
+<noscript>This investigation workspace requires JavaScript. The CLI is also available.</noscript>
+</body></html>

@@ -1,0 +1,532 @@
+{
+  "tool_version": "0.4.0",
+  "receipt_sha256": "6c8d8758a2319909fb7cb214b4197393a22332f77abb3ec9e60b3c75f840da6d",
+  "checks": [
+    {
+      "provider": "bitbucket",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:52.737+00:00",
+      "case_sha256": "9bbb23d1ea244b0e13492c15284c1af1a317ea50bf6110dbc9699810db2885df",
+      "evidence_digests": [
+        "15f0345e152c811be037d05a2da1afc65a68f4b9a03aac75d7f95b302b6d579e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "bluesky",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:37.350+00:00",
+      "case_sha256": "816f0ff76f773f2126d706ce96122cf53c5c3217289293ce0edbee2f75b49584",
+      "evidence_digests": [
+        "e3b4809aff1710e0b95f2552e87060731ae7489462c60287e1e9b04eb3647010"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "bluesky",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:39.086+00:00",
+      "case_sha256": "45260e8dae6b461864c2f63f810d503d62c411ed21892eee28a8aa595ea22706",
+      "evidence_digests": [
+        "32867998968ff9ad304cf7c377f3293a9cfdf9e8581551f870bdd020b6e47a7b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "chess-com",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:38.368+00:00",
+      "case_sha256": "ecca824e0273011d7abb1bbaa7240911aff40b754ef83f55a404f4864db5c7dc",
+      "evidence_digests": [
+        "988d9a2e0e4f066a9e5d6a313b6eca7f5fc9ff05cdcee735b7cc1d3561f2f8c8"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "codeberg",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:50.744+00:00",
+      "case_sha256": "2309192b524bdbd8d6207f06552ff3ddf35cc8de85ce0b8e0a22d89fb57e5f98",
+      "evidence_digests": [
+        "4443adb476ebab508d0f5379b1729c12f19ffd798627946fc7f07a451ad4c42d"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "dev-community",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:53.780+00:00",
+      "case_sha256": "9d9bcd7e2ff8803a83a88c0e244dbf39b4346c7e50141a8abd026451e202bdfc",
+      "evidence_digests": [
+        "660da307095471249b67607897675247681a153100e34e8829a5054692d4f45f"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "email-dns",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:52.726+00:00",
+      "case_sha256": "7c9071ff00eaf35e82e7f8425ca8c1791dd5fed2dcd98b6f8bd4d9fd0edf8e4e",
+      "evidence_digests": [
+        "14b7f3ba62aac61a22876354d8117486b3de03024df3e7d81acb4d9fd7783659",
+        "2615e33d38ca021ddbc6ab130f2982ec4c5b5444fa9d8c6cddc1592bc23a4147"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "email-policy",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:55.255+00:00",
+      "case_sha256": "79626810b6a65f0cabcb0e9f6a41dac58e3bd92245f4f9d1270ee4b5e32d4778",
+      "evidence_digests": [
+        "7047ed5a15ba2c3a6df8c1b7c19a0e644f6565af955446c38825b778735e6faf",
+        "18cc806bddce281df92bbf36a8baf7bcb3b6f5513de1d10693b626da1e4a222c"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "github",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:08.679+00:00",
+      "case_sha256": "b58612d595c6660035ed60512530d076838b8b1824e71782e6117aa5b1ba5bb6",
+      "evidence_digests": [
+        "45977689cfbcd7a7cf2c7add668eb6e3fefbfd533fc7d207d0354c7e50bda867",
+        "0fdf84659b900f1e26b5a5dbf804475f9f27ecf1d07d3e80a8d589fa268f8e59"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "gitlab",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:05.710+00:00",
+      "case_sha256": "e0f3a9c3026c92cd184ddcf4c8db9322817dc1ea1a4c932f12abbc3d0063e0b9",
+      "evidence_digests": [
+        "9108e66003e3d9d504146aa5d480dd0db70d33168310dae198fba33fbbb220d7"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "hacker-news",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:08:58.440+00:00",
+      "case_sha256": "73e8581f78dddb8f4affa5a26ac08f207fd6541063b7562ae7237101ed5db9c8",
+      "evidence_digests": [
+        "b1acf6c965a6ff3c1f48ecff36db3d35eae821dcb8e595ddffb8036b79b08ccd"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "hugging-face",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:35.815+00:00",
+      "case_sha256": "91f55c351fb4b575416319457fe9764db489946328e0b19ef87c11935ad2a0ee",
+      "evidence_digests": [
+        "b9b28bd403ba20a6137b0ef9949f5b4bfa81e4042f15f09af6aa2f6dda38bd9e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:09.117+00:00",
+      "case_sha256": "7c5f32a87561445dd398eabafe3b6370ac54feb073036b935915865f77a41b02",
+      "evidence_digests": [
+        "952bc3d1f360a99ccc7de0d63a05f43f662eedbe80e5e5949d33e3f6b3a99c3b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:21.023+00:00",
+      "case_sha256": "d9eb98ecaf1708147efb638f8373c809118c7a2c84998780b9258fbe5db89757",
+      "evidence_digests": [
+        "921bd10d445f830fc100f5fc537105d3abad23e650831943069ed226b5af9269"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "keybase",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:37.249+00:00",
+      "case_sha256": "f11daa98c9716c40e1a2f9a22a874378d71194f06517205aef550488a6b20e1a",
+      "evidence_digests": [
+        "3715f2a649038456113190a67a388d17da79dc088e19c4485622c8f96cfc6788"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "lichess",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:29.138+00:00",
+      "case_sha256": "6870db420fb0ecc0f42e5fcc1fab2b77a70cb7aed6ad2ed00319842adbfd9a49",
+      "evidence_digests": [
+        "9d5ab2da9c1c7a2283759576cd743c44d8cce5943edd751ffc9a736f3bd59f7e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "mastodon-webfinger",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:59.069+00:00",
+      "case_sha256": "8737db8361bcbf77d8861fd4015f4f044cc6f6e5e8afb471aa8274d353fa40a7",
+      "evidence_digests": [
+        "061cdcdfb2f29d4ec13512fef2d439732bccfa7cff12bb206b3be7f1fa86332b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "nairaland",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:53.740+00:00",
+      "case_sha256": "70d945763768396cb11a4e383124508c6b438a6ad0521fb6ebb43072919d7325",
+      "evidence_digests": [
+        "bb2c3343a0da216a2f29ac911040c92bd12b171c2588f765264e244aa3a3071b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "peertube",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:41.037+00:00",
+      "case_sha256": "48c4b8d06e1be725bdff17b2bcecfd55e528a6ebc90b788696223bbc918025ed",
+      "evidence_digests": [
+        "cbcacb6f1d3153ee7b969a5825dbc181846d1ad40a252b1e4f392316719a1516"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "qiita",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:09:52.865+00:00",
+      "case_sha256": "b582ecdd678273bf6109a0fb53a4a65ad6fdc22c0d360f0fc41e963e00bc74da",
+      "evidence_digests": [
+        "87b4bc4cc6506b0a2e0b97d3f63959f0001c307cc5239fc3b72a354133073bd3"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "roblox",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:07.161+00:00",
+      "case_sha256": "2d18f63658e0f5d9116d184dd2afe5136aedc970075dbf609021183cb9a419b4",
+      "evidence_digests": [
+        "88e7cc904821dc3be2210b2dadbcd2168da5dac649cc5d89a2975a514557b0f6"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "stack-overflow",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:03.471+00:00",
+      "case_sha256": "da3a6c473392e5e23776e1c8b74d53c93b4e144102247a50db0320d9ba7b709b",
+      "evidence_digests": [
+        "ac600b68b2986ec2440ad7b85e74167175d319af5173c899f6bdf3f488580f1e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "stack-overflow",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:04.085+00:00",
+      "case_sha256": "159c644705e8d3d6c58b8f80106917676edd1a2d74c101e4de6e75815ccb7d09",
+      "evidence_digests": [
+        "149e537dad420fe48558567a4c7ad904faf431dd8033a69f988af4c8a97ca82d"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "threads-webfinger",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:15.265+00:00",
+      "case_sha256": "28567cbb694d1013ef60710fe484e5a027919082f40f4fd2bf77635b5b1370bf",
+      "evidence_digests": [
+        "573c7c4d14d4d6058c66cd3fdf48af6bab02f5e334f44a9aa51b87636329ba68"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "tiktok-public",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:16.939+00:00",
+      "case_sha256": "9dac825c1765c75fdcbfba8999b8973e283a9769bfb49bc01d13e6045c5d8391",
+      "evidence_digests": [
+        "af1c909a1bc7fa82708c23e43477a035480a50c68be05eb2b48c5587c6046323"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "wikidata-org",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:21.429+00:00",
+      "case_sha256": "451690f028c1b554e626991683a19661a8527b217a5c5951d700601ba7ab6299",
+      "evidence_digests": [
+        "5bbf13cebf1d5fecfa48a541aa58a8fd0e0e7c92d228fcda87207df28fd8ff10",
+        "ce3b5ed57c1384a42ff8a2d0f4c689a146c80bd0eeb88bcd4114ffefd7b03057",
+        "025a4000c51868e43a9d488604f06fad97dc2e0907b0bbb2d3b792c5419c9f52"
+      ],
+      "operations": 3
+    },
+    {
+      "provider": "wikidata-org",
+      "kind": "phone",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:26.041+00:00",
+      "case_sha256": "134125995449cbf365eaf45b552837df5102b0bf8d73e1d8f8df4de1eaf72873",
+      "evidence_digests": [
+        "48814d269b7bd711c608c53b93b6a08c158f218d8083800666e03448e35b73ae",
+        "1fb383063cc84ca397f7630928836eccd3f779870b4edefc9e47df34b1f20a01",
+        "2bbcd858e5214f5f5d7e14267cd339ef0198608df0b66356b9ae004d2505e471",
+        "9b4cc3a244ca70901d5a1f5614667640db3e108552749355a9b0dfb0ad3ef88c"
+      ],
+      "operations": 4
+    },
+    {
+      "provider": "wikidata-social",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:28.484+00:00",
+      "case_sha256": "bccadd3cf815004c08e140d568e5ddf0c0df0fc50d40944d341729e0fc87c327",
+      "evidence_digests": [
+        "718102d27e95eb39590399e33bd8a87eb5015d0f14c7ad8db34d0ac6da7c3539",
+        "b2dc3b7270c42a12d715322514970863614264de0236bd720cdf4eaaaaa3f915"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "youtube-feed",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:31.260+00:00",
+      "case_sha256": "8ec1a532226209108324fe94cd99fa0950cdc8bde7a89dd2bcf9c7072302f48f",
+      "evidence_digests": [
+        "2d5fb1186b93146fa021f0d5ed70ed12925d33670ddc41964055f58f7bf3809f"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "youtube-video-author",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T15:10:31.771+00:00",
+      "case_sha256": "dda56263ffec8a4f2c328268bb680c0dacac75d062d5de7f1f8240f272c4aa68",
+      "evidence_digests": [
+        "0f977d5e93d716cff6f2006ade77a53125c1062940c5a48951a5ea7188f96f00"
+      ],
+      "operations": 1
+    }
+  ],
+  "finished_at": "2026-11-27T15:11:06.098+00:00",
+  "health": {
+    "bitbucket": {
+      "username": "VERIFIED"
+    },
+    "bluesky": {
+      "username": "VERIFIED",
+      "name": "VERIFIED"
+    },
+    "chess-com": {
+      "username": "VERIFIED"
+    },
+    "codeberg": {
+      "username": "VERIFIED"
+    },
+    "dailymotion": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "dev-community": {
+      "username": "VERIFIED"
+    },
+    "email-dns": {
+      "email": "VERIFIED"
+    },
+    "email-policy": {
+      "email": "VERIFIED"
+    },
+    "facebook": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "facebook-contact": {
+      "email": "MISSING_CREDENTIALS",
+      "phone": "MISSING_CREDENTIALS"
+    },
+    "facebook-pages": {
+      "name": "MISSING_CREDENTIALS"
+    },
+    "flickr": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "github": {
+      "username": "VERIFIED"
+    },
+    "github-owner": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "gitlab": {
+      "username": "VERIFIED"
+    },
+    "google-owner": {
+      "email": "MISSING_CREDENTIALS",
+      "phone": "MISSING_CREDENTIALS"
+    },
+    "gravatar": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "hacker-news": {
+      "username": "VERIFIED"
+    },
+    "hugging-face": {
+      "username": "VERIFIED"
+    },
+    "instagram": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "instagram-business": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "jamiiforums": {
+      "username": "VERIFIED",
+      "name": "VERIFIED"
+    },
+    "keybase": {
+      "username": "VERIFIED"
+    },
+    "kick": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "lichess": {
+      "username": "VERIFIED"
+    },
+    "linkedin": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "linkedin-org": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "mastodon": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "mastodon-webfinger": {
+      "username": "VERIFIED"
+    },
+    "nairaland": {
+      "username": "VERIFIED"
+    },
+    "peertube": {
+      "username": "VERIFIED"
+    },
+    "pinterest": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "qiita": {
+      "username": "VERIFIED"
+    },
+    "reddit": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "reddit-user": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "roblox": {
+      "username": "VERIFIED"
+    },
+    "snapchat": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "snapchat-owner": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "soundcloud": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "stack-overflow": {
+      "username": "VERIFIED",
+      "name": "VERIFIED"
+    },
+    "steam-community": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "telegram": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "telegram-public": {
+      "username": "TIMEOUT"
+    },
+    "threads": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "threads-webfinger": {
+      "username": "VERIFIED"
+    },
+    "tiktok": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "tiktok-public": {
+      "username": "VERIFIED"
+    },
+    "tumblr": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "twitch": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "vimeo": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "vk": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "wikidata-org": {
+      "email": "VERIFIED",
+      "phone": "VERIFIED"
+    },
+    "wikidata-social": {
+      "name": "VERIFIED"
+    },
+    "x": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "x-post": {
+      "username": "TIMEOUT"
+    },
+    "youtube": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "youtube-feed": {
+      "username": "VERIFIED"
+    },
+    "youtube-video-author": {
+      "username": "VERIFIED"
+    }
+  }
+}

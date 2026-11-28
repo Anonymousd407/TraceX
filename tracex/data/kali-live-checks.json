@@ -1,0 +1,422 @@
+{
+  "tool_version": "0.2.0",
+  "checked_at": "2026-11-27T07:18:49.751+00:00",
+  "verified_this_run": 8,
+  "checks": [
+    {
+      "provider": "github",
+      "target": "github",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "github",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://api.github.com/users/github",
+          "collected_at": "2026-11-27T07:18:47.526+00:00",
+          "evidence_ids": [
+            "7f3aedeb84b2443b926dd7341a647202"
+          ],
+          "version": "1",
+          "http_status": 200
+        },
+        {
+          "provider": "github",
+          "outcome": "FOUND",
+          "reason": "Collected 1 links entries.",
+          "source": "https://api.github.com/users/github/social_accounts",
+          "collected_at": "2026-11-27T07:18:49.363+00:00",
+          "evidence_ids": [
+            "ce47977834014933a73103bf18a7a695"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "7f3aedeb84b2443b926dd7341a647202",
+          "provider": "github",
+          "version": "1",
+          "source": "https://api.github.com/users/github",
+          "collected_at": "2026-11-27T07:18:47.525+00:00",
+          "fields": {
+            "provider": "github",
+            "handle": "github",
+            "account_id": "9919",
+            "url": "https://github.com/github",
+            "description": "How people build software.",
+            "links": [
+              "https://github.com/about"
+            ],
+            "created_at": "2008-05-11T04:37:31Z",
+            "activity": [],
+            "account_type": "Organization",
+            "record_type": "observed_profile"
+          },
+          "digest": "67d3f19c2c898929b85135daa00f63c79abd5344a367ddb4f7693bcde10eae14"
+        },
+        {
+          "id": "ce47977834014933a73103bf18a7a695",
+          "provider": "github",
+          "version": "1",
+          "source": "https://api.github.com/users/github/social_accounts",
+          "collected_at": "2026-11-27T07:18:49.362+00:00",
+          "fields": {
+            "account_id": "9919",
+            "links": [
+              "https://github.com/about"
+            ]
+          },
+          "digest": "0fdf84659b900f1e26b5a5dbf804475f9f27ecf1d07d3e80a8d589fa268f8e59"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:49.363+00:00"
+    },
+    {
+      "provider": "bluesky",
+      "target": "bsky.app",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "bluesky",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=bsky.app",
+          "collected_at": "2026-11-27T07:18:46.914+00:00",
+          "evidence_ids": [
+            "db9393caf9b14170ae2091a5017936c7"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "db9393caf9b14170ae2091a5017936c7",
+          "provider": "bluesky",
+          "version": "1",
+          "source": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=bsky.app",
+          "collected_at": "2026-11-27T07:18:46.914+00:00",
+          "fields": {
+            "provider": "bluesky",
+            "handle": "bsky.app",
+            "account_id": "did:plc:z72i7hdynmk6r22z27h6tvur",
+            "url": "https://bsky.app/profile/did:plc:z72i7hdynmk6r22z27h6tvur",
+            "description": "official Bluesky account (check username\ud83d\udc46) Bugs, feature requests, feedback: [email]",
+            "links": [],
+            "created_at": "2023-04-12T04:53:57.057Z",
+            "activity": [],
+            "record_type": "observed_profile"
+          },
+          "digest": "874b9e419146ecb64f4444fb3a8d70b6e5ad2ddc9ecd6e368b99eff241eb74d5"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:46.915+00:00"
+    },
+    {
+      "provider": "dev-community",
+      "target": "devteam",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "dev-community",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://dev.to/api/organizations/devteam",
+          "collected_at": "2026-11-27T07:18:48.895+00:00",
+          "evidence_ids": [
+            "784cf39eb81d40638781257aefb72eba"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "784cf39eb81d40638781257aefb72eba",
+          "provider": "dev-community",
+          "version": "1",
+          "source": "https://dev.to/api/organizations/devteam",
+          "collected_at": "2026-11-27T07:18:48.895+00:00",
+          "fields": {
+            "provider": "dev-community",
+            "handle": "devteam",
+            "account_id": "1",
+            "url": "https://dev.to/devteam",
+            "description": "The team behind this very platform. \ud83d\ude04",
+            "links": [],
+            "created_at": "2016-02-03T01:04:28Z",
+            "activity": [],
+            "account_type": "Organization",
+            "record_type": "observed_profile"
+          },
+          "digest": "660da307095471249b67607897675247681a153100e34e8829a5054692d4f45f"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:48.896+00:00"
+    },
+    {
+      "provider": "codeberg",
+      "target": "Codeberg",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "codeberg",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://codeberg.org/api/v1/users/Codeberg",
+          "collected_at": "2026-11-27T07:18:47.833+00:00",
+          "evidence_ids": [
+            "28ac52ef756f4a64b22781f25a580c98"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "28ac52ef756f4a64b22781f25a580c98",
+          "provider": "codeberg",
+          "version": "1",
+          "source": "https://codeberg.org/api/v1/users/Codeberg",
+          "collected_at": "2026-11-27T07:18:47.833+00:00",
+          "fields": {
+            "provider": "codeberg",
+            "handle": "Codeberg",
+            "account_id": "37566",
+            "url": "https://codeberg.org/Codeberg",
+            "description": "Codeberg is a non-profit, community-led effort that provides Git hosting and other services for free and open source projects.",
+            "links": [
+              "https://codeberg.org"
+            ],
+            "created_at": "2022-01-09T23:34:52+01:00",
+            "activity": [],
+            "record_type": "observed_profile"
+          },
+          "digest": "4443adb476ebab508d0f5379b1729c12f19ffd798627946fc7f07a451ad4c42d"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:47.834+00:00"
+    },
+    {
+      "provider": "bitbucket",
+      "target": "atlassian",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "bitbucket",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://api.bitbucket.org/2.0/workspaces/atlassian",
+          "collected_at": "2026-11-27T07:18:48.321+00:00",
+          "evidence_ids": [
+            "e6af4d4b7a3347bc9ae6d3867067b7d5"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "e6af4d4b7a3347bc9ae6d3867067b7d5",
+          "provider": "bitbucket",
+          "version": "1",
+          "source": "https://api.bitbucket.org/2.0/workspaces/atlassian",
+          "collected_at": "2026-11-27T07:18:48.321+00:00",
+          "fields": {
+            "provider": "bitbucket",
+            "handle": "atlassian",
+            "account_id": "02b941e3-cfaa-40f9-9a58-cec53e20bdc3",
+            "url": "https://bitbucket.org/atlassian/",
+            "description": "",
+            "links": [],
+            "created_at": "2018-11-29T02:26:39.297476+00:00",
+            "activity": [],
+            "account_type": "Workspace",
+            "record_type": "observed_profile"
+          },
+          "digest": "15f0345e152c811be037d05a2da1afc65a68f4b9a03aac75d7f95b302b6d579e"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:48.322+00:00"
+    },
+    {
+      "provider": "lichess",
+      "target": "lichess",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "lichess",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://lichess.org/api/user/lichess",
+          "collected_at": "2026-11-27T07:18:48.527+00:00",
+          "evidence_ids": [
+            "c293b745fc964ca28ccee1e4cea14083"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "c293b745fc964ca28ccee1e4cea14083",
+          "provider": "lichess",
+          "version": "1",
+          "source": "https://lichess.org/api/user/lichess",
+          "collected_at": "2026-11-27T07:18:48.527+00:00",
+          "fields": {
+            "provider": "lichess",
+            "handle": "Lichess",
+            "account_id": "lichess",
+            "url": "https://lichess.org/@/Lichess",
+            "description": "https://i.imgur.com/2HhZd2d.jpg",
+            "links": [],
+            "created_at": "2010-11-22T21:09:36+00:00",
+            "activity": [],
+            "record_type": "observed_profile"
+          },
+          "digest": "95d60418819fa008afd0c3b7c77150d2a5f053096e3d72f6232fc9695c29e9b7"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:48.528+00:00"
+    },
+    {
+      "provider": "hugging-face",
+      "target": "huggingface",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "hugging-face",
+          "outcome": "FOUND",
+          "reason": "Structured profile matched the approved identifier.",
+          "source": "https://huggingface.co/api/organizations/huggingface/overview",
+          "collected_at": "2026-11-27T07:18:48.893+00:00",
+          "evidence_ids": [
+            "3ee50d241bf341dba5113948affbeab3"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "3ee50d241bf341dba5113948affbeab3",
+          "provider": "hugging-face",
+          "version": "1",
+          "source": "https://huggingface.co/api/organizations/huggingface/overview",
+          "collected_at": "2026-11-27T07:18:48.893+00:00",
+          "fields": {
+            "provider": "hugging-face",
+            "handle": "huggingface",
+            "account_id": "5e67bd5b1009063689407478",
+            "url": "https://huggingface.co/huggingface",
+            "description": "The AI community building the future.",
+            "links": [],
+            "created_at": null,
+            "activity": [],
+            "account_type": "Organization",
+            "record_type": "observed_profile"
+          },
+          "digest": "b9b28bd403ba20a6137b0ef9949f5b4bfa81e4042f15f09af6aa2f6dda38bd9e"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:48.895+00:00"
+    },
+    {
+      "provider": "email-dns",
+      "target": "iana.org",
+      "verified": true,
+      "operations": [
+        {
+          "provider": "email-dns",
+          "outcome": "FOUND",
+          "reason": "Observed 4 public MX record(s).",
+          "source": "https://dns.google/resolve?name=iana.org&type=MX",
+          "collected_at": "2026-11-27T07:18:49.371+00:00",
+          "evidence_ids": [
+            "1f12984988734a1caa0299bb301fc5aa"
+          ],
+          "version": "1",
+          "http_status": 200
+        },
+        {
+          "provider": "email-dns",
+          "outcome": "FOUND",
+          "reason": "Observed 4 public NS record(s).",
+          "source": "https://dns.google/resolve?name=iana.org&type=NS",
+          "collected_at": "2026-11-27T07:18:49.750+00:00",
+          "evidence_ids": [
+            "b2d860a740b542528f7378d9faf866c4"
+          ],
+          "version": "1",
+          "http_status": 200
+        }
+      ],
+      "evidence": [
+        {
+          "id": "1f12984988734a1caa0299bb301fc5aa",
+          "provider": "email-dns",
+          "version": "1",
+          "source": "https://dns.google/resolve?name=iana.org&type=MX",
+          "collected_at": "2026-11-27T07:18:49.371+00:00",
+          "fields": {
+            "domain": "iana.org",
+            "record_type": "MX",
+            "records": [
+              {
+                "priority": 10,
+                "host": "pechora6.icann.org"
+              },
+              {
+                "priority": 10,
+                "host": "pechora7.icann.org"
+              },
+              {
+                "priority": 10,
+                "host": "pechora8.icann.org"
+              },
+              {
+                "priority": 10,
+                "host": "pechora1.icann.org"
+              }
+            ],
+            "rcode": 0,
+            "interpretation": "Observed 4 public MX record(s)."
+          },
+          "digest": "e32cacd53d537ca2e312d33569e7e96f49e5476475e573f08797e4fd96a5261d"
+        },
+        {
+          "id": "b2d860a740b542528f7378d9faf866c4",
+          "provider": "email-dns",
+          "version": "1",
+          "source": "https://dns.google/resolve?name=iana.org&type=NS",
+          "collected_at": "2026-11-27T07:18:49.750+00:00",
+          "fields": {
+            "domain": "iana.org",
+            "record_type": "NS",
+            "records": [
+              {
+                "host": "c.iana-servers.net"
+              },
+              {
+                "host": "ns.icann.org"
+              },
+              {
+                "host": "b.iana-servers.net"
+              },
+              {
+                "host": "a.iana-servers.net"
+              }
+            ],
+            "rcode": 0,
+            "interpretation": "Observed 4 public NS record(s)."
+          },
+          "digest": "cf138cbcdcfd7b8261f2d418275d696849b1884634c5681128fb02d170f14d7b"
+        }
+      ],
+      "finished_at": "2026-11-27T07:18:49.750+00:00"
+    }
+  ]
+}

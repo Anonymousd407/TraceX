@@ -1,0 +1,30 @@
+{
+  "tool_version": "0.4.0",
+  "receipt_sha256": "4c428a3afc2ad0b2aed34ce3b8103b32a641948de43ddee117f68df8135fc430",
+  "checks": [
+    {
+      "provider": "linkedin-search",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-28T19:50:54.639+00:00",
+      "case_sha256": "bd3e31a4621cbdfa884ffbf5b4f64aae466f6dcad7137ec722a7da921e426a46",
+      "evidence_digests": [
+        "4d31179ed21b5438776aca507ff9fec1cf82230b5db4630fe102ed2b5016ac90",
+        "67beb6a7e35ba6051c5f801659a1326f59f976ec0dca62ec354d93e208865794",
+        "e27b63348451199bb18e905cabc32bf4994604e1631bd7d064d4f4e35a034a36",
+        "62803b4471bd7ee9ec35e888b75be48a987cf18dc258327b648d98b5a708c259",
+        "5b7f585e5c188dfe41bd1ce3289beaeebff4dec9b76bbd6856dee8ce69fc0bd4",
+        "7daf7e2c5b3a7bb77ccfe668c99b52605bade202fac9c52ee73b802ce48ff3ae",
+        "9df78d0aaf9dac2c7e42b5c9e0cb27dad6242ec51302b81dd9d31adcf4b73753",
+        "3b86a3dd6747a131a2d7509df5f3a698168a807f7b06943cd147f2af81db5133"
+      ],
+      "operations": 8
+    }
+  ],
+  "finished_at": "2026-11-28T19:50:54.661+00:00",
+  "health": {
+    "linkedin-search": {
+      "name": "VERIFIED"
+    }
+  }
+}

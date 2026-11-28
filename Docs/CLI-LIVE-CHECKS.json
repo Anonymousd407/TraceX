@@ -1,0 +1,159 @@
+{
+  "tool_version": "0.2.0",
+  "checked_at": "2026-11-27T06:49:51.147+00:00",
+  "verified_this_run": 0,
+  "checks": [
+    {
+      "provider": "github",
+      "target": "github",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "github",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://api.github.com/users/github",
+          "collected_at": "2026-11-27T06:49:50.838+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.840+00:00"
+    },
+    {
+      "provider": "bluesky",
+      "target": "bsky.app",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "bluesky",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=bsky.app",
+          "collected_at": "2026-11-27T06:49:50.841+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.843+00:00"
+    },
+    {
+      "provider": "dev-community",
+      "target": "devteam",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "dev-community",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://dev.to/api/users/by_username?url=devteam",
+          "collected_at": "2026-11-27T06:49:50.841+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.843+00:00"
+    },
+    {
+      "provider": "codeberg",
+      "target": "Codeberg",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "codeberg",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://codeberg.org/api/v1/users/Codeberg",
+          "collected_at": "2026-11-27T06:49:50.840+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.841+00:00"
+    },
+    {
+      "provider": "bitbucket",
+      "target": "atlassian",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "bitbucket",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://api.bitbucket.org/2.0/workspaces/atlassian",
+          "collected_at": "2026-11-27T06:49:50.843+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.845+00:00"
+    },
+    {
+      "provider": "lichess",
+      "target": "lichess",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "lichess",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://lichess.org/api/user/lichess",
+          "collected_at": "2026-11-27T06:49:50.844+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.845+00:00"
+    },
+    {
+      "provider": "hugging-face",
+      "target": "huggingface",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "hugging-face",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://huggingface.co/api/organizations/huggingface/overview",
+          "collected_at": "2026-11-27T06:49:50.844+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:50.845+00:00"
+    },
+    {
+      "provider": "email-dns",
+      "target": "iana.org",
+      "verified": false,
+      "operations": [
+        {
+          "provider": "email-dns",
+          "outcome": "PROVIDER_UNAVAILABLE",
+          "reason": "DNS resolution failed.",
+          "source": "https://dns.google/resolve?name=iana.org&type=MX",
+          "collected_at": "2026-11-27T06:49:51.147+00:00",
+          "evidence_ids": [],
+          "version": "1",
+          "http_status": null
+        }
+      ],
+      "evidence": [],
+      "finished_at": "2026-11-27T06:49:51.147+00:00"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+include constraints-tested.txt
+include main.py
+include Docs/ARCHITECTURE.md Docs/FINAL-AUDIT.md Docs/IMPLEMENTATION-ROADMAP.md
+include Docs/PROVIDERS.md Docs/REQUIREMENTS.md Docs/TECHNICAL-RESEARCH.md Docs/VERIFICATION.md
+include Docs/PLATFORM-CATALOG.csv
+include Docs/CLI-LIVE-CHECKS.json
+include kali-live-checks.json tracex/data/kali-live-checks.json
+recursive-include tests *.py *.cjs
+include tracex/static/index.html tracex/static/style.css tracex/static/app.js
+include tracex/data/catalog.csv
+
+include tracex/data/report.css
+include tracex/data/platform-brands.woff2 tracex/data/brand-font-license.txt
+prune reports
+global-exclude .env .env.* *.pem *.key *.p12 *.py[cod] .~lock.*
+
+include tracex/data/host-checks.json tracex/data/host-checks-0.3.json tracex/data/host-health.json tracex/data/host-health-20261127T151106Z.json tracex/data/host-health-20261128T195054Z.json

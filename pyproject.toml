@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracex-osint"
+version = "0.4.0"
+description = "Local, evidence-attributed public profile investigations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27,<1", "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pydantic>=2.8,<3", "phonenumbers>=8.12,<10", "email-validator>=2.2,<3",
+                "dnspython>=2.9.2,<3", "opentelemetry-api>=1.45.2,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+pdf = ["pycairo>=1.20"]
+
+[project.scripts]
+tracex = "tracex.cli:main"
+tracex-verify-live = "tracex.verify_live:main"
+
+[tool.setuptools]
+packages = ["tracex", "tracex.providers"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+tracex = ["static/index.html", "static/style.css", "static/app.js", "data/catalog.csv", "data/report.css", "data/platform-brands.woff2", "data/brand-font-license.txt", "data/kali-live-checks.json", "data/host-checks.json", "data/host-checks-0.3.json", "data/host-health.json", "data/host-health-20261127T151106Z.json", "data/host-health-20261128T195054Z.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

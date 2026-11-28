@@ -1,0 +1,1 @@
+"""Reviewed public-source adapters."""

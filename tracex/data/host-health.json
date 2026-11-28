@@ -1,0 +1,372 @@
+{
+  "tool_version": "0.4.0",
+  "receipt_sha256": "f252e8ed81a0b276dfcbb753429445159b33596066db01284c9038955eb1a245",
+  "checks": [
+    {
+      "provider": "bitbucket",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:37:37.432+00:00",
+      "case_sha256": "0d64b8e5daa17a9de1fe40a55cb62a2f1549267a4720555490d6190eecf86c85",
+      "evidence_digests": [
+        "15f0345e152c811be037d05a2da1afc65a68f4b9a03aac75d7f95b302b6d579e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "bluesky",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T14:37:49.102+00:00",
+      "case_sha256": "ad1ee031878d137777bac4a4e9b528e073415ca5f599c848d1b7989e238f0581",
+      "evidence_digests": [
+        "32867998968ff9ad304cf7c377f3293a9cfdf9e8581551f870bdd020b6e47a7b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "codeberg",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:37:59.136+00:00",
+      "case_sha256": "de602a0c93f7c8550c5f22bd98fff26ba4894484cef0692702164a7b45de213a",
+      "evidence_digests": [
+        "4443adb476ebab508d0f5379b1729c12f19ffd798627946fc7f07a451ad4c42d"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "email-dns",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:12.343+00:00",
+      "case_sha256": "677d364d3fe74b3e7692d35effe55e244798e80300924f7f6c70e06efe1f46c6",
+      "evidence_digests": [
+        "d3b992d5283e492f843de9e80e5d8d14f0227513b33c636940e0d4e9e6de0ced",
+        "008131dbb60f26bb859bb1ad9bddd75f8e3550300953bdf09af2821ebbe0be35"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "email-policy",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:16.030+00:00",
+      "case_sha256": "1acdac97477785ea9a931fdd168fe0aacfbaaef883069f9ca707867d492213a6",
+      "evidence_digests": [
+        "7047ed5a15ba2c3a6df8c1b7c19a0e644f6565af955446c38825b778735e6faf",
+        "18cc806bddce281df92bbf36a8baf7bcb3b6f5513de1d10693b626da1e4a222c"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "github",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:20.638+00:00",
+      "case_sha256": "e01715f26a9b7e9c55efc4c5e0b26f3ae0f8d502549f579c519b604209840155",
+      "evidence_digests": [
+        "45977689cfbcd7a7cf2c7add668eb6e3fefbfd533fc7d207d0354c7e50bda867",
+        "0fdf84659b900f1e26b5a5dbf804475f9f27ecf1d07d3e80a8d589fa268f8e59"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "gitlab",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:23.408+00:00",
+      "case_sha256": "c20795ba18842d0e886b76c62614d76052bf12b9e5f673ccf32e1c2477e4701a",
+      "evidence_digests": [
+        "9108e66003e3d9d504146aa5d480dd0db70d33168310dae198fba33fbbb220d7"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "hacker-news",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:27.190+00:00",
+      "case_sha256": "1e49ed85956d5d90e05278aad2bbb66d70ecfbf11b51efa0bdca8c25abdc28de",
+      "evidence_digests": [
+        "b1acf6c965a6ff3c1f48ecff36db3d35eae821dcb8e595ddffb8036b79b08ccd"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "hugging-face",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:30.569+00:00",
+      "case_sha256": "d6561109e2ae63b59c12f0e7153e4c998b8673393be2babd071ce48f878be7c0",
+      "evidence_digests": [
+        "b9b28bd403ba20a6137b0ef9949f5b4bfa81e4042f15f09af6aa2f6dda38bd9e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:33.924+00:00",
+      "case_sha256": "b895bddc5203d247ea88a6e0f550172e57ffdda1107588370957e7abed4abd48",
+      "evidence_digests": [
+        "952bc3d1f360a99ccc7de0d63a05f43f662eedbe80e5e5949d33e3f6b3a99c3b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:38.070+00:00",
+      "case_sha256": "114a23ea42a5a827e8e8e60ac24d1faeacdb82247fb85a81db7c7c1a4c6dc245",
+      "evidence_digests": [
+        "921bd10d445f830fc100f5fc537105d3abad23e650831943069ed226b5af9269"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "keybase",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:43.520+00:00",
+      "case_sha256": "acbc3f8bb1ca2df9ac0a62a295c76b0dffaef4f060b89b2bb0d862744d0efd80",
+      "evidence_digests": [
+        "3715f2a649038456113190a67a388d17da79dc088e19c4485622c8f96cfc6788"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "mastodon-webfinger",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:38:51.660+00:00",
+      "case_sha256": "a13907be1a04c40d2604bb881556b4e61f5630be1d382833c64f6c623dce4c57",
+      "evidence_digests": [
+        "061cdcdfb2f29d4ec13512fef2d439732bccfa7cff12bb206b3be7f1fa86332b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "threads-webfinger",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:39:53.300+00:00",
+      "case_sha256": "4aa373a6d020c1afc53fd997932dbd204ab57ac267055448e61d737692085e58",
+      "evidence_digests": [
+        "573c7c4d14d4d6058c66cd3fdf48af6bab02f5e334f44a9aa51b87636329ba68"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "tiktok-public",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:39:57.895+00:00",
+      "case_sha256": "54941f33cc751abbad5006a6caa932658a8d1f53aab3754ac031649fd5a9216c",
+      "evidence_digests": [
+        "af1c909a1bc7fa82708c23e43477a035480a50c68be05eb2b48c5587c6046323"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "youtube-video-author",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T14:40:49.103+00:00",
+      "case_sha256": "0d43b78014debf748405be7f788b7f4bc3737aef1be1f53186c7d679fe59c9f8",
+      "evidence_digests": [
+        "0f977d5e93d716cff6f2006ade77a53125c1062940c5a48951a5ea7188f96f00"
+      ],
+      "operations": 1
+    }
+  ],
+  "finished_at": "2026-11-27T14:40:49.114+00:00",
+  "health": {
+    "bitbucket": {
+      "username": "VERIFIED"
+    },
+    "bluesky": {
+      "username": "TIMEOUT",
+      "name": "VERIFIED"
+    },
+    "chess-com": {
+      "username": "TIMEOUT"
+    },
+    "codeberg": {
+      "username": "VERIFIED"
+    },
+    "dailymotion": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "dev-community": {
+      "username": "TIMEOUT"
+    },
+    "email-dns": {
+      "email": "VERIFIED"
+    },
+    "email-policy": {
+      "email": "VERIFIED"
+    },
+    "facebook": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "facebook-contact": {
+      "email": "MISSING_CREDENTIALS",
+      "phone": "MISSING_CREDENTIALS"
+    },
+    "facebook-pages": {
+      "name": "MISSING_CREDENTIALS"
+    },
+    "flickr": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "github": {
+      "username": "VERIFIED"
+    },
+    "github-owner": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "gitlab": {
+      "username": "VERIFIED"
+    },
+    "google-owner": {
+      "email": "MISSING_CREDENTIALS",
+      "phone": "MISSING_CREDENTIALS"
+    },
+    "gravatar": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "hacker-news": {
+      "username": "VERIFIED"
+    },
+    "hugging-face": {
+      "username": "VERIFIED"
+    },
+    "instagram": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "instagram-business": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "jamiiforums": {
+      "username": "VERIFIED",
+      "name": "VERIFIED"
+    },
+    "keybase": {
+      "username": "VERIFIED"
+    },
+    "kick": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "lichess": {
+      "username": "TIMEOUT"
+    },
+    "linkedin": {
+      "email": "MISSING_CREDENTIALS"
+    },
+    "linkedin-org": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "mastodon": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "mastodon-webfinger": {
+      "username": "VERIFIED"
+    },
+    "nairaland": {
+      "username": "TIMEOUT"
+    },
+    "peertube": {
+      "username": "TIMEOUT"
+    },
+    "pinterest": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "qiita": {
+      "username": "TIMEOUT"
+    },
+    "reddit": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "reddit-user": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "roblox": {
+      "username": "TIMEOUT"
+    },
+    "snapchat": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "snapchat-owner": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "soundcloud": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "stack-overflow": {
+      "username": "TIMEOUT",
+      "name": "TIMEOUT"
+    },
+    "steam-community": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "telegram": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "telegram-public": {
+      "username": "TIMEOUT"
+    },
+    "threads": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "threads-webfinger": {
+      "username": "VERIFIED"
+    },
+    "tiktok": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "tiktok-public": {
+      "username": "VERIFIED"
+    },
+    "tumblr": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "twitch": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "vimeo": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "vk": {
+      "username": "MISSING_CREDENTIALS"
+    },
+    "wikidata-org": {
+      "email": "TIMEOUT",
+      "phone": "TIMEOUT"
+    },
+    "wikidata-social": {
+      "name": "TIMEOUT"
+    },
+    "x": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "x-post": {
+      "username": "TIMEOUT"
+    },
+    "youtube": {
+      "username": "MISSING_CREDENTIALS",
+      "name": "MISSING_CREDENTIALS"
+    },
+    "youtube-feed": {
+      "username": "TIMEOUT"
+    },
+    "youtube-video-author": {
+      "username": "VERIFIED"
+    }
+  }
+}

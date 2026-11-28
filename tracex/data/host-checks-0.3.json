@@ -1,0 +1,223 @@
+{
+  "tool_version": "0.3.0",
+  "receipt_sha256": "052d14fdaf08a7eb8b51e80cac872104f32c606162f808aa63fed5e9d24743d4",
+  "checks": [
+    {
+      "provider": "bitbucket",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:09.085+00:00",
+      "case_sha256": "7ba68f6d699f852f2b96161b46973bc9f04142e1b69cfaef35f33c26f99d781e",
+      "evidence_digests": [
+        "15f0345e152c811be037d05a2da1afc65a68f4b9a03aac75d7f95b302b6d579e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "bluesky",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:10.414+00:00",
+      "case_sha256": "f32d21391d61dea77c86814d4b3a4a04ed41eb233d0570deef6510bb41a306fc",
+      "evidence_digests": [
+        "5a4a8c8c8a7dd34ae16e669b2d99a7f39a95c5c13d489569dfac0ae9f9fb28f1"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "bluesky",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:11.130+00:00",
+      "case_sha256": "dba4e8a67e6f761e34ccd8a5353f541666571c06595282b29339f2d2e9b457de",
+      "evidence_digests": [
+        "32867998968ff9ad304cf7c377f3293a9cfdf9e8581551f870bdd020b6e47a7b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "chess-com",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:12.258+00:00",
+      "case_sha256": "b448a6d150bec6cb96cd5b62a0b8d54471e8a8fc8a6ef012bb21a024342da4ca",
+      "evidence_digests": [
+        "988d9a2e0e4f066a9e5d6a313b6eca7f5fc9ff05cdcee735b7cc1d3561f2f8c8"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "codeberg",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:14.337+00:00",
+      "case_sha256": "f2f0efaee4bf4a32a6f386f66847589213afe2c00be29bcda11b8450fad522bc",
+      "evidence_digests": [
+        "4443adb476ebab508d0f5379b1729c12f19ffd798627946fc7f07a451ad4c42d"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "dev-community",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:16.354+00:00",
+      "case_sha256": "b9c96c71a65c0ed0434d59cec04deeca3d81154ca39d18467c811521d1fc9f31",
+      "evidence_digests": [
+        "660da307095471249b67607897675247681a153100e34e8829a5054692d4f45f"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "email-dns",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:18.212+00:00",
+      "case_sha256": "156921cde181a25b4b7e85c68e0517f98045ceeec03f6bc0592916ebf8bc753c",
+      "evidence_digests": [
+        "502c1e14409e3bf23587123bbfcfa72503a301c74a936bb787585930df5041ec",
+        "2615e33d38ca021ddbc6ab130f2982ec4c5b5444fa9d8c6cddc1592bc23a4147"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "email-policy",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:20.451+00:00",
+      "case_sha256": "f1c609094746f1d80c8c9fdf60ecc906200dfcc8d5ce2df759ae59d80c571bd9",
+      "evidence_digests": [
+        "7047ed5a15ba2c3a6df8c1b7c19a0e644f6565af955446c38825b778735e6faf",
+        "18cc806bddce281df92bbf36a8baf7bcb3b6f5513de1d10693b626da1e4a222c"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "github",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:22.568+00:00",
+      "case_sha256": "ed91037023f33cd7109f922dcbe3f9a12342bc489b058bba1b90ba9fd65ee4cc",
+      "evidence_digests": [
+        "45977689cfbcd7a7cf2c7add668eb6e3fefbfd533fc7d207d0354c7e50bda867",
+        "0fdf84659b900f1e26b5a5dbf804475f9f27ecf1d07d3e80a8d589fa268f8e59"
+      ],
+      "operations": 2
+    },
+    {
+      "provider": "gitlab",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:24.148+00:00",
+      "case_sha256": "58c11165b90207829b1199e724bf44f7e171cdcb133975a67fd2261d13790e2c",
+      "evidence_digests": [
+        "9108e66003e3d9d504146aa5d480dd0db70d33168310dae198fba33fbbb220d7"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "hugging-face",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:27.266+00:00",
+      "case_sha256": "a837b1bcf552abc99cd7a1c404e48723038f842ed3d2280bc43203c6c1f369aa",
+      "evidence_digests": [
+        "b9b28bd403ba20a6137b0ef9949f5b4bfa81e4042f15f09af6aa2f6dda38bd9e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:28.469+00:00",
+      "case_sha256": "2ccdf8b4789304278278759b1f7733d1d705ed90b03ba322d56f81fa54a979ec",
+      "evidence_digests": [
+        "952bc3d1f360a99ccc7de0d63a05f43f662eedbe80e5e5949d33e3f6b3a99c3b"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "jamiiforums",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:29.078+00:00",
+      "case_sha256": "8168471764534bfbe0688955bec481e5d9130b3d4b664660a8ec53e562186525",
+      "evidence_digests": [
+        "921bd10d445f830fc100f5fc537105d3abad23e650831943069ed226b5af9269"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "lichess",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:31.246+00:00",
+      "case_sha256": "e6ad07ea2c70e27f4d53280e592bf7289f72d4d7133998b2daae3431e1424f7d",
+      "evidence_digests": [
+        "9d5ab2da9c1c7a2283759576cd743c44d8cce5943edd751ffc9a736f3bd59f7e"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "qiita",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:37.961+00:00",
+      "case_sha256": "9b4876187d3b8749b50fbd56a822ab3febd6dffc85b3501347f62b6e73ddae14",
+      "evidence_digests": [
+        "87b4bc4cc6506b0a2e0b97d3f63959f0001c307cc5239fc3b72a354133073bd3"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "roblox",
+      "kind": "username",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:39.292+00:00",
+      "case_sha256": "5fafd415178b33d5ac2e6a9ff83f925a9895424c777a7bb85895659a038046de",
+      "evidence_digests": [
+        "88e7cc904821dc3be2210b2dadbcd2168da5dac649cc5d89a2975a514557b0f6"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "stack-overflow",
+      "kind": "name",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:40.728+00:00",
+      "case_sha256": "e8b91968598e0757e2c5904d08965bda171101275bddaffad792487403880a90",
+      "evidence_digests": [
+        "149e537dad420fe48558567a4c7ad904faf431dd8033a69f988af4c8a97ca82d"
+      ],
+      "operations": 1
+    },
+    {
+      "provider": "wikidata-org",
+      "kind": "email",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:52.820+00:00",
+      "case_sha256": "5fa131382f09071b765a3e2f5495055c61b6c81f2b71e25dbeef594f1e734091",
+      "evidence_digests": [
+        "5bbf13cebf1d5fecfa48a541aa58a8fd0e0e7c92d228fcda87207df28fd8ff10",
+        "ce3b5ed57c1384a42ff8a2d0f4c689a146c80bd0eeb88bcd4114ffefd7b03057",
+        "025a4000c51868e43a9d488604f06fad97dc2e0907b0bbb2d3b792c5419c9f52"
+      ],
+      "operations": 3
+    },
+    {
+      "provider": "wikidata-org",
+      "kind": "phone",
+      "version": "1",
+      "finished_at": "2026-11-27T12:58:54.154+00:00",
+      "case_sha256": "ed7ca1ac35fe99f6183dc950a7d49bbfdb278cb0ab026f77fe1f54a58fc93854",
+      "evidence_digests": [
+        "48814d269b7bd711c608c53b93b6a08c158f218d8083800666e03448e35b73ae",
+        "1fb383063cc84ca397f7630928836eccd3f779870b4edefc9e47df34b1f20a01",
+        "2bbcd858e5214f5f5d7e14267cd339ef0198608df0b66356b9ae004d2505e471",
+        "9b4cc3a244ca70901d5a1f5614667640db3e108552749355a9b0dfb0ad3ef88c"
+      ],
+      "operations": 4
+    }
+  ]
+}

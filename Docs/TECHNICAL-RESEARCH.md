@@ -1,0 +1,74 @@
+# TraceX technical research
+
+**Research basis, 27 November 2026.** The original design review used provider contracts, service terms, upstream projects and publisher release records. The implementation added GitLab, Hacker News, DEV, Chess.com and Keybase adapters using their published contracts. The [as-built matrix](PROVIDERS.md) and [verification report](VERIFICATION.md) supersede planning estimates below. Maintenance dates describe package activity and do not establish the availability of a particular lookup.
+
+## Source decisions
+
+The [worldwide catalog](PLATFORM-CATALOG.csv) is a seed inventory of names and reference sites. Most entries have had no API or availability review. Coverage includes Tanzanian and other African communities, regional forums, multilingual networks, messaging services, and specialist networks. A reference URL identifies the product or its publisher. It supplies no evidence that the service permits identifier lookup. [JamiiForums](https://www.jamiiforums.com/) · [Nairaland](https://www.nairaland.com/) · [ShareChat](https://sharechat.com/) · [Mastodon server directory](https://joinmastodon.org/servers)
+
+For expansion, Wikidata offers a social networking service class and an official website property. Treat those fields as discovery leads. A former website may remain in a record, and local forums or new products may lack a record altogether. Reconcile candidates with publisher sources and regional submissions. The initial CSV is a manually assembled inventory. [Wikidata class](https://www.wikidata.org/wiki/Q3220391) · [Official website property](https://www.wikidata.org/wiki/Property:P856)
+
+### GitHub · include for usernames and declared social links
+
+The public REST endpoints `GET /users/{username}` and `GET /users/{username}/social_accounts` work without credentials for public resources. The first supplies a login, numeric account ID, account type and profile URL. The second supplies provider names and URLs listed by that account. Preserve the account type so an organization cannot be silently presented as a person. A listed URL is evidence of what the GitHub profile declares. TraceX can report it even when it has no connector for the destination platform. [User endpoint](https://docs.github.com/en/rest/users/users#get-a-user) · [Social accounts endpoint](https://docs.github.com/en/rest/users/social-accounts#list-social-accounts-for-a-user)
+
+Pin the documented REST API date `2026-03-10` and use the public response only. Anonymous requests share a 60-per-hour IP budget. One successful lookup with social links consumes two requests. GitHub also applies secondary limits. Serialize this adapter's operations and honor rate signals on 403 or 429. Interpret 404 as no public result at that locator. GitHub's privacy policy for acceptable use ties personal-data collection to the user's authorized purpose. Limit this adapter to self-assessments or subjects who authorized that use. [API versions](https://docs.github.com/en/rest/about-the-rest-api/api-versions) · [Rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) · [Error handling](https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api) · [Acceptable use](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) · [API terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#h-api-terms)
+
+### Bluesky · include for social profiles
+
+The published Lexicon defines `app.bsky.actor.getProfile` as an unauthenticated read that accepts a handle or DID. Use the cached public AppView at `public.api.bsky.app`. The result schema requires a DID and handle. Other fields such as the account creation timestamp are optional. A DID provides a durable account key while the handle can change. A bare alias is insufficient to identify a custom domain. Show a single demonstrable default-namespace expansion and accept a supplied full handle. [Profile method](https://github.com/bluesky-social/bsky/blob/main/lexicons/app/bsky/actor/getProfile.json) · [Response schema](https://github.com/bluesky-social/bsky/blob/main/lexicons/app/bsky/actor/defs.json) · [Handle specification](https://atproto.com/specs/handle)
+
+Bluesky documents the public AppView separately from authenticated hosting services. Their quotas are not interchangeable. Expect cache lag, back off on throttling and retain unknown errors as inconclusive. The profile Lexicon describes the success response but does not enumerate a reliable “missing” error. Capture an authorized contract example before assigning a specific service error that meaning. Publishing a protocol or client library does not license redistribution of an account holder's content. [AppView guidance](https://github.com/bluesky-social/bsky-docs/blob/main/docs/advanced-guides/rate-limits.md) · [Bluesky terms](https://bsky.social/about/support/tos)
+
+### Gravatar · include as an optional email source
+
+Its v3 profile method accepts a slug or an email-derived SHA-256 identifier. Gravatar specifies trimming and lowercasing the email before hashing. The response can contain a public profile URL. Use an authenticated server-side API key for this adapter, the provider's recommended integration path. A missing key produces a skip. A documented profile 404 means no visible Gravatar profile for this query. It says nothing about other services. Omit the email hash, raw request path and sensitive response fields from persisted evidence. Prefer a safe public slug as a provisional profile key and use a case-local reference if the public URL embeds the hash. [Profile contract](https://docs.gravatar.com/rest/api-data-specifications/endpoints-references/) · [Hash specification](https://docs.gravatar.com/rest/hash/) · [Authentication](https://docs.gravatar.com/rest/authentication/) · [Service terms](https://automattic.com/tos/)
+
+This is a deterministic transformation. Anyone with a plausible email can calculate the same value. Treat disclosure of the hash as a disclosure of identifying information. Obtain specific approval for Gravatar and keep the ordinary case-record email normalization separate from its hashing rule.
+
+### Phone and email declarations · include as a local evidence source
+
+A subject can supply a dated record connecting a number or email to one or more account references. An exact match can recover those references offline and gives the analyst a source to cite. The record may be outdated or incorrect, so it carries the **declared** label. For phone numbers, the maintained numbering-plan library can check syntax and assigned number patterns. It cannot establish a subscriber, account ownership or membership of a social service. No reviewed platform contract above offers a suitable public phone reverse lookup. [Python phonenumbers documentation](https://pypi.org/project/phonenumbers/)
+
+### Mastodon · include as a primary social-profile source
+
+The accounts lookup method accepts a username or WebFinger address. Its documentation currently lists a user token with the `read:accounts` scope. A production adapter also needs an approved instance, its operator's terms and instance-specific handling of rate headers. Lookups depend on the instance's knowledge of an account. A negative from one instance has limited coverage. Use one configured instance, demonstrate profiles hosted there and key each account by instance plus local account ID. Missing credentials are a visible coverage gap. [Lookup contract](https://docs.joinmastodon.org/methods/accounts/#lookup) · [Rate headers](https://docs.joinmastodon.org/api/rate-limits/) · [Example instance terms](https://mastodon.social/terms-of-service)
+
+### Public posts, connected profiles and links to other platforms
+
+Bluesky's author-feed method returns posts and reposts. A separately authorized read gives the examiner a concrete footprint beyond an account URL. Fetch one page, check the author DID and record type, and retain references to up to three original public posts. Keep the time the post was published separate from the time TraceX observed it. [Author-feed contract](https://github.com/bluesky-social/bsky/blob/main/lexicons/app/bsky/feed/getAuthorFeed.json)
+
+TikTok's user-info endpoint returns the account authorizing the app. Its username field requires the profile scope. For this access path, use an approved app, request only the necessary basic and profile scopes, and compare the connected account's username with the case input. Test missing scopes, revoked consent and a mismatched account. The desktop login flow supports a registered loopback redirect with PKCE. Live delivery depends on app access and owner participation. [User-info endpoint](https://developers.tiktok.com/docs/en/tiktok-api-v2-get-user-info) · [Login Kit](https://developers.tiktok.com/docs/en/login-kit-overview)
+
+Instagram, Facebook and YouTube URLs may appear in a source profile. Attribute each URL to that source and mark its destination as unqueried. A public handle alone does not grant API access. For example, Meta describes a specific research environment and account coverage for its Instagram Content Library. YouTube documents a channel-handle lookup and also sets restrictions on aggregating API data. Keep these live connectors out of this release pending an access and permitted-use review for the intended workflow. [Meta Instagram coverage](https://developers.facebook.com/documentation/meta-content-library/content-library-api/guides/ig-accounts) · [YouTube channel method](https://developers.google.com/youtube/v3/docs/channels/list) · [YouTube developer policies](https://developers.google.com/youtube/terms/developer-policies)
+
+## Open-source components
+
+| Candidate | License and maintenance signal | Reliability, limitation and decision |
+| --- | --- | --- |
+| Sherlock | MIT. PyPI records a September 2026 release. [Publisher record](https://pypi.org/project/sherlock-project/) | Its username catalog provides breadth. An exact-platform account ID and auditable absence semantics depend on the individual site's checks. Use it as a comparison in the interview. Keep it outside the application. |
+| Maigret | MIT for the public project. PyPI records a November 2026 release. [Upstream license](https://github.com/soxoj/maigret/blob/main/LICENSE) · [Publisher record](https://pypi.org/project/maigret/) | Supports many sites and recursive discovery. Upstream identifies site-check maintenance as an ongoing cost. Its broader search and data collection exceed the case scope. Omit the dependency. |
+| phonenumbers | Apache-2.0. The Python port tracks Google's metadata. PyPI records a November 2026 release. [Project and history](https://pypi.org/project/phonenumbers/) | Adopt for offline parsing, validation and E.164 formatting. Metadata ages as numbering plans change. Include TZ fixtures when updating it. |
+| email-validator | Unlicense for current releases. PyPI records a November 2026 release. [Project, license and options](https://pypi.org/project/email-validator/) | Adopt for syntax and normalization. Disable deliverability checks to keep DNS out of local cases. Syntax alone cannot establish mailbox control. |
+
+Tool licenses govern their software. Each external API has its own service terms, quotas and data-use conditions. Keep the licenses and notices for the exact versions shipped in the implementation dependency inventory. Do not infer permission to copy profile content from a permissive library license.
+
+## Recommended implementation stack
+
+| Choice | Engineering rationale and trade-off | Upstream evidence |
+| --- | --- | --- |
+| CPython 3.13, standard-library asyncio, argparse, JSON and hashlib | A supported interpreter baseline covers bounded I/O, terminal arguments, exports and digests. The CLI can prompt for identifiers without storing them in shell history. | [Python support lifecycle](https://devguide.python.org/versions/) · [argparse](https://docs.python.org/3.13/library/argparse.html) |
+| HTTPX, BSD-3-Clause | One async transport for all providers, with timeouts and injectable mock responses. Pin a stable compatible version after running contract tests. PyPI shows release activity in November 2026. | [Transports](https://www.python-httpx.org/advanced/transports/) · [Package metadata](https://pypi.org/project/httpx/) |
+| Pydantic, MIT | Validate case inputs, retained evidence and report structure once. Require identity fields, tolerate new unused provider fields and discard them. PyPI shows November 2026 release activity. | [Publisher record](https://pypi.org/project/pydantic/) |
+| FastAPI and Uvicorn, MIT and BSD-3-Clause respectively | Serve a small loopback application that invokes the same investigation service as the CLI. Their package histories show releases in November and September 2026 respectively. | [FastAPI](https://pypi.org/project/fastapi/) · [Uvicorn](https://pypi.org/project/uvicorn/) |
+| Jinja2, BSD-3-Clause | Server-rendered pages avoid a separate JavaScript application. Configure HTML autoescaping. The publisher records a March 2025 release. Assess security notices when locking versions. | [Template integration](https://fastapi.tiangolo.com/advanced/templates/) · [Release history](https://pypi.org/project/Jinja2/) · [License](https://github.com/pallets/jinja/blob/main/LICENSE.txt) |
+| pytest, MIT | Offline table-driven provider tests, a frozen clock, synthetic records and CLI/web integration tests fit one test runner. PyPI shows October 2026 release activity. | [Publisher record](https://pypi.org/project/pytest/) |
+
+Dependencies should be pinned and tested together on the target interpreter. The assessment does not require a distributed task queue, persistent identity graph, paid aggregator or an LLM to assign confidence. The first three introduce operational dependencies. A model-generated score would require validation against ground truth that the assessment does not provide.
+
+## Questions to resolve with implementation evidence
+
+1. Do Bluesky, the configured Mastodon instance and the supplemental GitHub integration return the expected IDs and safe public locators on accounts the demonstrator controls? Can a TikTok owner connect with the approved scopes? Record the check date and software versions. Report any untested source explicitly.
+2. Which non-success Bluesky responses can be identified unambiguously? Keep unrecognized responses as errors until fixtures and the contract justify a stronger conclusion.
+3. Does the selected Gravatar response contain a usable public slug, and are all email-derived paths omitted from diagnostic and report fixtures? The demonstration must work without a Gravatar key.
+4. Can a second analyst reproduce the evidence digest, explain a conflict and identify which service actually saw the lookup? Use the interview rehearsal to check all three.
