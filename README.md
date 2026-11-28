@@ -15,7 +15,7 @@ python3 -m venv .venv
 .venv/bin/tracex search --username bsky.app --provider bluesky
 ```
 
-The Bluesky example uses a public organizational handle and requires network access. The [submission guide](SUBMISSION.md) describes the assessment. The [release download](https://github.com/Anonymousd407/TraceX/releases/tag/v0.4.0) provides the assessed ZIP and installable wheel. The source includes the [Bluesky](examples/bluesky-organization.html) and [Wikimedia](examples/wikimedia-declarations.html) example reports. Download an HTML file and open it locally to inspect the collected evidence.
+The Bluesky example uses a public organizational handle and requires network access. The [submission guide](SUBMISSION.md) describes the assessment. The [release download](https://github.com/Anonymousd407/TraceX/releases) provides the assessed ZIP and installable wheel. The source includes the [Bluesky](examples/bluesky-organization.html) and [Wikimedia](examples/wikimedia-declarations.html) example reports. Download an HTML file and open it locally to inspect the collected evidence.
 
 Running `tracex` opens the English command list below the AIDERS TECH wordmark and release coverage. Tables adapt to terminal width. Use `--no-color` before or after a command, or set `NO_COLOR=1`. Piped output uses plain text. For scripting, `providers --json` and `search --json` write a JSON document to stdout. Redirected `--version` prints one line.
 
