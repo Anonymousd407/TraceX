@@ -1,3 +1,5 @@
+![AIDERS TECH — TraceX | Advanced OSINT Intelligence Engine](Docs/assets/tracex-banner.png)
+
 # TraceX
 
 TraceX is a command-line tool for investigating public social profiles and authorized account associations. Shadrack Musa Nzowa developed it independently for the AidersTech technical assessment in Tanzania. Enter one identifier to run the compatible adapters and generate a standalone HTML report.
